@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galeria de Projetos</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Galeria de Projetos</h1>
+    <div class="filtros">
+      <button class="filtro ativo" data-cat="all">Todos</button>
+      <button class="filtro" data-cat="sites">Sites</button>
+      <button class="filtro" data-cat="apps">Apps</button>
+      <button class="filtro" data-cat="design">Design</button>
+    </div>
+  </header>
+
+  <section class="galeria">
+    <div class="item" data-cat="sites"><img src="./img/Captura de tela 2025-11-07 104807.png" alt="Projeto site" /></div>
+    <div class="item" data-cat="apps"><img src="./img/68-empreender-publieditorial.jpg.webp" alt="Projeto app" /></div>
+    <div class="item" data-cat="design"><img src="./img/Imagens-Sem-Direitos-Autorais.jpg" alt="Projeto design" /></div>
+    <div class="item" data-cat="sites"><img src="./img/Captura de tela 2025-11-07 104843.png" alt="Projeto site" /></div>
+    <div class="item" data-cat="apps"><img src="./img/images.jpg" alt="Projeto app" /></div>
+    <div class="item" data-cat="design"><img src="./img/images (1)55.jpg" alt="Projeto design" /></div>
+  </section>
+
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <span id="close">&times;</span>
+      <img id="modal-img" src="" alt="Projeto ampliado" />
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
